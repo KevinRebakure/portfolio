@@ -1,7 +1,7 @@
 const skills = [
   { label: "Languages", value: "Java, TypeScript, JavaScript, Python" },
   { label: "Frameworks", value: "Spring Boot, Next.js, React, Express.js" },
-  { label: "Focus", value: "System design" },
+  { label: "Focus", value: "System design, Agentic coding" },
 ];
 
 export default function Skills() {
